@@ -3,7 +3,7 @@
   "name": "Googleアカウントでログインしたい",
   "createdAt": "2026-12-21T17:39:01.855Z",
   "filename": "3b7ccfbe-9e86-49a3-b770-c64d39a44852.json",
-  "geminiStarted": false,
+  "geminiStarted": true,
   "messages": [
     {
       "id": "28b81f23-7cc8-4f0a-a149-2dd93fe18387",
@@ -15,6 +15,18 @@
       "parent_message_id": null,
       "created_at": "2026-12-21T17:39:56.968Z",
       "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "b320e7b2-152b-4351-a2b1-76057bf3c171",
+      "role": "agent",
+      "content": "どちらのご希望でしょうか？\n\n1. **このプロジェクトにGoogleログイン機能付きのWebサイト・アプリを作りたい**  \n   （もしこちらであれば、どんなアプリにしたいか、実際にGoogle認証を動かしたいか・まず見た目や画面から作りたいかもあわせて教えてください）\n2. **Antigravity自体にGoogleアカウントでログイン／アカウントを切り替えたい**\n3. **その他（Google CloudやFirebaseなどのツールにログインしたい等）**\n\n番号か簡単な内容で教えていただければ、すぐに進めます！",
+      "status": "completed",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "28b81f23-7cc8-4f0a-a149-2dd93fe18387",
+      "created_at": "2026-12-21T17:40:38.814Z",
+      "sender": "macOS",
       "is_cancelled": false
     }
   ]
